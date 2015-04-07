@@ -22,6 +22,7 @@ Here are some of the skills I developed while taking this course:
 Although not a part of the course, I also gained experience provisioning and testing apps on devices by modifying the run environment (scheme) in the Xcode IDE settings.
 
 I also learned about these iOS Frameworks/Classes:
+
 **UIKit**
 * UIButton
 * UILabel
